@@ -1,4 +1,14 @@
-﻿/* HEADER */
+﻿/*
+
+	"header.css"
+
+	Основные стили сайта
+	Используется с colors.css
+
+*/
+
+
+/* HEADER */
 
 .header {
 	background-color: var(--neutral-silver);
