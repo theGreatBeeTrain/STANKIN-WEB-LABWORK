@@ -1,0 +1,17 @@
+﻿/*
+
+	"fix.css"
+
+	Исправляет некошерные свойства по умолчанию
+
+*/
+
+body, p
+{
+	margin: 0;
+}
+
+a {
+	text-decoration: inherit;
+	color: inherit;
+}

@@ -1,0 +1,90 @@
+﻿/*
+	"buttons.css"
+
+	Кнопочки!
+
+*/
+
+button, .button {
+	border: none;
+	border-radius: 4px;
+	user-select: none;
+	cursor: pointer;
+}
+
+.button-size_big {
+	padding: 14px 32px;
+	font-size: 16px;
+	line-height: 1.5em;
+}
+
+.button-size_medium {
+	border-radius: 6px;
+	padding: 10px 20px;
+	font-size: 14px;
+	line-height: 20px;
+}
+
+.button-style_primary {
+	color: white;
+	background-color: var(--primary-color);
+}
+.button-style_primary:active {
+	background-color: var(--primary-color-s2);
+}
+
+.button-style_tetriary {
+	color: var(--primary-color);
+	background-color: var(--neutral-silver);
+}
+.button-style_tetriary:hover {
+	color: black;
+	background-color: var(--primary-color-t5);
+}
+.button-style_tetriary:active {
+	color: var(--primary-color-t5);
+	background-color: var(--neutral-gray-blue);
+}
+
+.button-type_icon {
+	display: inline-flex;
+	align-content: center;
+	justify-content: center;
+	gap: 8px;
+	font-size: 20px;
+	line-height: 28px;
+	font-weight: 600;
+}
+
+.button-wide {
+	width: 100%;
+	align-self: end;
+}
+
+.radio-parent {
+	position: relative;
+}
+
+.radio-controls {
+	position: absolute;
+	padding: 0;
+	margin: 0;
+	left: 50%;
+	top: 100%;
+	transform: translate(-50%, -75%)
+}
+
+.radio {
+	appearance: none;
+	border: 6px solid #4CAF4F;
+	opacity: 0.5;
+	border-radius: 50%;
+	width: 10px;
+	height: 10px;
+	padding: 0;
+	margin: 0 0.4em 1.5em;
+}
+
+.radio:checked {
+	opacity: 1;
+}

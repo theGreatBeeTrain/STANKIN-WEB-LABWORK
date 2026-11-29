@@ -1,0 +1,47 @@
+﻿.dish {
+	height: 366px;
+}
+
+.menu_cards {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 24px;
+}
+
+.dish > img {
+	border-radius: 8px;
+	min-width: 368px;
+	display: block;
+	margin: 0 auto;
+}
+
+.dish div {
+	color: #717171;
+	background-color: #F5F7FA;
+	border-radius: 8px;
+	width: 285px;
+	margin: 0 auto;
+	padding: 16px;
+	position: relative;
+	top: -96px;
+	text-align: center;
+	font-size: 20px;
+	line-height: 28px;
+	font-weight: 600;
+}
+
+.dish p {
+	margin: 0;
+}
+
+.dish button {
+	font-size: 20px;
+	height: 44px;
+	width: 100%;
+	padding: 7px 77px;
+	gap: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}

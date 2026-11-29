@@ -1,0 +1,18 @@
+﻿/*
+	"colors.css"
+
+	Переменные цветов для простого использования
+
+*/
+
+html
+{
+	--primary-color: #4CAF4F;
+	--primary-color-s2: #388E3B;
+	--primary-color-t5: #E8F5E9;
+	--neutral-silver: #F5F7FA;
+	--neutral-gray-blue: #ABBED1;
+	--neutral-gray: #717171;
+	--neutral-d-gray: #4D4D4D;
+	--neutral-black: #263238;
+}
