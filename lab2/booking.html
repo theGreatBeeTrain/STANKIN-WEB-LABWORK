@@ -38,10 +38,84 @@
 
 	<main class="main">
 
-		<section class="form">
-			<article class="content-block">
-				<input type="text" name="name"
+		<section>
+
+			<article class="content-block form">
+
+				<div class="form__title">
+					<p class="content-block__title_big">Забронируйте столик в нашем ресторане уже сейчас!</p>
+				</div>
+
+				<div class="form__fields">
+					<input class="form__field form__field_required" type="text" name="firstname" required placeholder="Имя" />
+					<input class="form__field form__field_required" type="text" name="lastname" required placeholder="Фамилия" />
+					<input class="form__field" type="text" name="fathername" placeholder="Отчество" />
+					<input class="form__field form__field_required" type="email" name="firstname" required placeholder="Электронная Почта" />
+					<input class="form__field form__field_required" type="date" name="date" required placeholder="Дата" />
+					<input class="form__field form__field_required" type="time" name="time" required placeholder="Время" />
+					<textarea class="form__field form__field_essay" type="text" name="additional" placeholder="Пожелания"></textarea>
+				</div>
+
+				<button class="button-style_primary button-size_big button_center">Записаться</button>
+
 			</article>
+
+			<article class="content-block table">
+
+				<div class="table__header">
+					<p class="content-block__title_mid">Расписание</p>
+				</div>
+
+				<div class="timetable">
+					<table>
+						<thead>
+							<tr>
+								<th>День Недели</th>
+								<th>Время Работы</th>
+								<th>Перерыв</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<th>Понедельник</th>
+								<th>09:00-21:00</th>
+								<th>-</th>
+							</tr>
+							<tr>
+								<th>Вторник</th>
+								<th>09:00-21:00</th>
+								<th>-</th>
+							</tr>
+							<tr>
+								<th>Среда</th>
+								<th>09:00-21:00</th>
+								<th>-</th>
+							</tr>
+							<tr>
+								<th>Четверг</th>
+								<th>09:00-21:00</th>
+								<th>-</th>
+							</tr>
+							<tr>
+								<th>Пятница</th>
+								<th>09:00-21:00</th>
+								<th>-</th>
+							</tr>
+							<tr>
+								<th>Суббота</th>
+								<th>09:00-21:00</th>
+								<th>-</th>
+							</tr>
+							<tr>
+								<th>Воскресенье</th>
+								<th>09:00-21:00</th>
+								<th>-</th>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</article>
+
 		</section>
 
 		<section>

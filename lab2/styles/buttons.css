@@ -61,6 +61,12 @@ button, .button {
 	align-self: end;
 }
 
+.button_center {
+	position:relative;
+	left: 50%;
+	transform: translateX(-50%)
+}
+
 .radio-parent {
 	position: relative;
 }
@@ -87,4 +93,24 @@ button, .button {
 
 .radio:checked {
 	opacity: 1;
+}
+
+.form__fields {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	margin: 2em 0;
+}
+
+.form__field {
+	padding: 8px;
+	border-radius: 8px;
+	width: 50%;
+	margin: 0 auto 2em;
+}
+
+.form__field_essay {
+	word-wrap: break-word;
+	overflow: scroll;
+	resize: vertical;
 }

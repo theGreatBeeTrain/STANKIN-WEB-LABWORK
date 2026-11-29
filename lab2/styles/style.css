@@ -234,3 +234,26 @@
 	text-align: center;
 	padding: 20px 10% 0;
 }
+
+.form__title {
+	margin: 2em 0;
+	text-align: center;
+}
+
+.table__header {
+	margin: 2em 0 1em;
+	text-align: center;
+}
+
+.timetable {
+	width: 80%;
+	margin: 20px auto;
+}
+
+.timetable table {
+	width: 100%
+}
+
+.timetable th {
+	font-weight: 700;
+}
