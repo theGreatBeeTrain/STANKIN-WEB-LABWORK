@@ -47,6 +47,10 @@ button, .button {
 	background-color: var(--neutral-gray-blue);
 }
 
+.button-position_center {
+	margin-top: 32px;
+}
+
 .button-type_icon {
 	display: inline-flex;
 	align-content: center;
