@@ -344,3 +344,48 @@
 	margin-top: 16px;
 	margin-bottom: 32px;
 }
+
+/* Попапы */
+.popup {
+	position: fixed;
+	/* display: none; */
+	width: 100vw;
+	height: 100vh;
+	background-color: rgba(0, 0, 0, 0.7);
+	z-index: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: 'Inter', 'Sans Serif Collection';
+}
+
+.popup__content {
+	background-color: whitesmoke;
+	width: 40%;
+	min-height: 40%;
+	padding: 5%;
+	border-radius: 20px;
+	text-align: center;
+}
+
+.block-scroll {
+	overflow: hidden;
+}
+
+.hidden {
+	display: none;
+}
+
+
+
+.label__text {
+	width: 100%;
+	text-align: left;
+	padding-top: 20px;
+}
+
+.checkbox-label {
+	display: grid;
+	align-items: center;
+	justify-content: left;
+}

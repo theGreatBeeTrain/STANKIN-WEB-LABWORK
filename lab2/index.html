@@ -13,7 +13,135 @@
 	<title>Ресторан "Время от Времени"</title>
 
 </head>
-<body>
+<body class="">
+
+	<div class="popup popup_type_signup hidden">
+		<div class="popup__content">
+			<button type="button" class="popup__close">Х</button>
+			<h2>Зарегестрироваться:</h2>
+			<form class="popup__form form_signup">
+			<label class="popup__label">
+				<p class="label__text">Почта (Логин)</p>
+				<input
+					type="email"
+					name="user-email"
+					id="user-email"
+					class="popup__input popup__input_type_email"
+					placeholder="Ваш e-mail"
+					autocomplete="off"
+					required
+				/>
+			</label>
+			<label class="popup__label">
+				<p class="label__text">Пароль</p>
+				<input
+					type="password"
+					name="user-password"
+					id="user-password"
+					class="popup__input popup__input_type_password"
+					placeholder="Ваш пароль"
+					autocomplete="off"
+					maxlength="20"
+					required
+				/>
+			</label>
+			<label class="popup__label">
+				<p class="label__text">Повторите Пароль</p>
+				<input
+					type="password"
+					name="user-password-repeat"
+					id="user-password-repeat"
+					class="popup__input popup__input_type_password-repeat"
+					placeholder="Повторите Пароль"
+					autocomplete="off"
+					required
+				/>
+			</label>
+			<label class="popup__label">
+				<p class="label__text">Никнейм</p>
+				<input
+					type="text"
+					name="user-nickname"
+					id="user-nickname"
+					class="popup__input popup__input_type_nickname"
+					placeholder="Ваш никнейм"
+					autocomplete="off"
+					required
+				/>
+			</label>
+			<label class="popup__label">
+				<p class="label__text">Пол</p>
+			<select
+				class="popup__input popup__input_type_gender"
+				id="user-gender"
+				name="font-family"
+				placeholder="Выберите пол"
+				required
+			>
+                <option value="m">Мужской</option>
+                <option value="f">Женский</option>
+                <option value="ds" selected>...</option>
+            </select>
+			</label>
+			<label class="popup__label checkbox-label">
+				<p class="label__text">Я согласен с политикой конфеденциальности</p>	
+				<input
+					type="checkbox"
+					name="user-policy-agreement"
+					id="user-policy-agreement"
+					class="popup__input popup__input-checkbox popup__input_type_agreement"
+					value="user-policy-agreement"
+					required
+					>
+			</label>
+			<button
+              type="submit"
+              class="signup-button-confirm button popup__button button-style_primary button-size_big"
+            >
+				Зарегистрироваться
+            </button>
+			</form>
+		</div>
+	</div>
+
+	<div class="popup popup_type_login hidden">
+		<div class="popup__content">
+			<button type="button" class="popup__close">Х</button>
+			<h2>Войти:</h2>
+			<form class="popup__form form_login">
+				<label class="popup__label">
+					<p class="label__text">Логин</p>
+					<input
+						type="email"
+						name="login-email"
+						id="login-email"
+						class="popup__input popup__input_type_email"
+						placeholder="Ваш e-mail"
+						autocomplete="off"
+						required
+					/>
+				</label>
+				<label class="popup__label">
+					<p class="label__text">Пароль</p>
+					<input
+						type="password"
+						name="login-password"
+						id="login-password"
+						class="popup__input popup__input_type_password"
+						placeholder="Ваш пароль"
+						autocomplete="off"
+						required
+					/>
+				</label>
+			<button
+              type="submit"
+              class="login-button-confirm button popup__button button-style_primary button-size_big"
+            >
+				Войти
+            </button>
+			</form>
+		</div>
+	</div>
 
 	<header class="header">
 
@@ -30,8 +158,9 @@
 		</div>
 
 		<div class="header__login-buttons header__container">
-			<button id="button_login" class="button-style_tetriary button-size_medium">Войти</button>
-			<button id="button_signup" class="button-style_primary button-size_medium">Зарегестрироваться</button>
+			<button id="button_login" class="login-button button-style_tetriary button-size_medium">Войти</button>
+			<button id="button_signup" class="signup-button button-style_primary button-size_medium">Зарегестрироваться</button>
+			<button id="button_logout" class="signout button-style_tetriary button-size_medium hidden">Выйти</button>
 		</div>
 
 	</header>
@@ -49,7 +178,7 @@
 					<p class="content-block__title_big">Lessons and insights<p>
 					<p class="content-block__title_big content-block__title_green">from 8 years</p>
 					<p class="content-block-big__paragraph">Where to grow your business as a photographer: site or social media?</p>
-					<button id="button_signup" class="button-size_big button-style_primary">Зарегестрироваться</button>
+					<button id="button_signup_banner" class="signup-button button-size_big button-style_primary">Зарегестрироваться</button>
 				</div>
 				<img src="images/Illustration01.png" />
 			</article>
@@ -289,6 +418,8 @@
 
 	</footer>
 
+	<!-- <script src="./scripts/script.js" type="module"></script> -->
+	<script src="./scripts/signup-login.js" type="module"></script>
 
 </body>
 </html>

@@ -119,3 +119,23 @@ button, .button {
 	overflow: scroll;
 	resize: vertical;
 }
+
+.popup__input{
+	width: 100%;
+	text-align: left;
+	padding: 8px 4px;
+	border-radius: 8px;
+}
+
+.popup__input-checkbox {
+	width: auto;
+	justify-self: start;
+}
+
+.popup__close {
+	left: 77.5%;
+	position: absolute;
+	height: 70px;
+	width: 70px;
+	font-size: 60px;
+}
